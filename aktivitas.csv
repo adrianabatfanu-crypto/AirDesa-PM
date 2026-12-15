@@ -1,0 +1,16 @@
+﻿id,nama,predecessor,durasi_cpm,a,m,b
+A,Survei dan pengukuran,,3.0,2.0,3.0,5.0
+B,Perizinan dan koordinasi warga,,4.0,3.0,4.0,6.0
+C,Pengadaan pipa,,6.0,5.0,6.0,9.0
+D,Mobilisasi alat,B,3.0,2.0,3.0,5.0
+E,Galian jalur pipa,A,9.0,8.0,9.0,12.0
+F,Pondasi bak penampung,A,1.0,1.0,1.0,3.0
+G,Pembuatan intake,B,4.0,3.0,4.0,6.0
+H,Pemasangan pipa utama,"C,D",5.0,4.0,5.0,7.0
+I,Pengadaan pompa,"C,D",4.0,3.0,4.0,6.0
+J,Pemasangan pipa distribusi,E,3.0,2.0,3.0,5.0
+K,Pemasangan bak penampung,"F,G,H",6.0,5.0,6.0,9.0
+L,Pemasangan keran umum,"F,G,H",3.0,2.0,3.0,5.0
+M,Instalasi pompa,I,6.0,5.0,6.0,9.0
+N,Pengujian jaringan,"J,K",9.0,8.0,9.0,12.0
+O,Serah terima proyek,"L,M,N",2.0,1.0,2.0,4.0
